@@ -17,7 +17,7 @@ El desarrollo cumple estrictamente con los requisitos técnicos de POO, arquitec
 
 | Integrante | RUT | Carrera | GitHub |
 | :--- | :--- | :--- | :--- |
-| **Benjamín Rojas** | 22.086.016-7 | ICCI | [@BenjaminRojasA]](https://github.com/BenjaminRojasA) |
+| **Benjamín Rojas** | 22.086.016-7 | ICCI | [@BenjaminRojasA](https://github.com/BenjaminRojasA) |
 | **Ignacio Cataldo** | 21.944.808-2 | ICCI | [@ignaciocataldo](https://github.com/ignaciocataldo) |
 
 ### Referentes Académicos
